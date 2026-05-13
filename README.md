@@ -57,7 +57,30 @@ THEME = {
 4. Set it in `.env`:
 
 ```env
+
+
+
+
+
+
+
+cd /root/sm-shop-receipt-themed
+source venv/bin/activate
+pip install -r requirements.txt
+python -m playwright install chromium
+python -m playwright install-deps chromium
+python -m py_compile app.py themes/*.py
 RECEIPT_THEME=royal_purple
 ```
 
 5. Restart service.
+
+
+sudo systemctl restart sm-shop-receipt
+sudo systemctl status sm-shop-receipt
+
+
+
+check themes:
+
+curl https://yourdomain.com/themes
